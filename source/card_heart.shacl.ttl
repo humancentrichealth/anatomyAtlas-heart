@@ -1,0 +1,11 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+# CARD-HEART SHACL. Copyright (c) 2026 Timothy Charles Holborn. CC BY-NC-ND 4.0.
+
+<urn:qualia:anatomy:organ:card-heart/shape> a sh:NodeShape ;
+    sh:targetNode <urn:qualia:anatomy:organ:card-heart> ;
+    sh:property [
+        sh:path rdfs:seeAlso ;
+        sh:minCount 4
+    ] .

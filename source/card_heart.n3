@@ -1,0 +1,20 @@
+@prefix fma: <http://purl.org/sig/ont/fma/> .
+@prefix uberon: <http://purl.obolibrary.org/obo/UBERON_> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix shex: <http://www.w3.org/ns/shex#> .
+
+# Adult four-chamber heart gold source identity.
+# Copyright (c) 2026 Timothy Charles Holborn. CC BY-NC-ND 4.0.
+
+<urn:qualia:anatomy:organ:card-heart> rdfs:label "Adult four-chamber heart with arch, pulmonary bifurcation, coronaries and sulcus fat" ;
+    rdfs:seeAlso fma:5001, uberon:0000948, uberon:0002084, uberon:0002080, uberon:0002079, uberon:0002078, uberon:0003385, uberon:0002012, uberon:0001585, uberon:0001625 .
+fma:5001 rdfs:label "heart" .
+uberon:0000948 rdfs:label "heart" .
+uberon:0002084 rdfs:label "heart left ventricle" .
+uberon:0002080 rdfs:label "heart right ventricle" .
+uberon:0002079 rdfs:label "right cardiac atrium" .
+uberon:0002078 rdfs:label "left cardiac atrium" .
+uberon:0003385 rdfs:label "aorta" .
+uberon:0002012 rdfs:label "pulmonary trunk" .
+uberon:0001585 rdfs:label "superior vena cava" .
+uberon:0001625 rdfs:label "left anterior descending coronary artery" .

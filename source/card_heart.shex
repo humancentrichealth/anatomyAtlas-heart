@@ -1,0 +1,9 @@
+# CARD-HEART ShEx identity. Copyright (c) 2026 Timothy Charles Holborn. CC BY-NC-ND 4.0.
+PREFIX fma: <http://purl.org/sig/ont/fma/>
+PREFIX uberon: <http://purl.obolibrary.org/obo/UBERON_>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+<HeartShape> {
+  rdfs:label xsd:string ;
+  rdfs:seeAlso IRI+
+}

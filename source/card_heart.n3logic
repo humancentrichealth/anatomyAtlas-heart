@@ -1,0 +1,6 @@
+@prefix fma: <http://purl.org/sig/ont/fma/> .
+@prefix log: <http://www.w3.org/2000/10/swap/log#> .
+
+# CARD-HEART N3Logic containment. Copyright (c) 2026 Timothy Charles Holborn. CC BY-NC-ND 4.0.
+
+{ ?chamber fma:contained_in <urn:qualia:anatomy:organ:card-heart> } => { ?chamber fma:regional_part_of <urn:qualia:anatomy:organ:card-heart> } .
